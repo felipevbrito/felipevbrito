@@ -1,4 +1,4 @@
-# 👩🏻‍💻 F. VINICIUS
+# 👨🏻‍💻 F. VINICIUS
 
 **`Desenvolvedor`**
 
@@ -9,7 +9,7 @@ My name is F. Vinicius. I am currently pursuing a degree in Systems Analysis and
         <img 
             alt="Total de estrelas" 
             title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+            src="https://custom-icon-badges.demolab.com/github/stars/felipevbrito?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
         />
     </a>
     <a href="https://github.com/felipevbrito?tab=followers">
@@ -89,7 +89,22 @@ My name is F. Vinicius. I am currently pursuing a degree in Systems Analysis and
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
-
+<img 
+    align="left" 
+    alt="Django" 
+    title="Django"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" 
+/>
+<img 
+    align="left" 
+    alt="Docker" 
+    title="Docker"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" 
+/>
 <br/>
 <br/>
 
@@ -112,25 +127,6 @@ My name is F. Vinicius. I am currently pursuing a degree in Systems Analysis and
   />
 
 </p>
-
-
-## Hi, I am F. Vinícius 
-
-<div align="center">
-  <a href="https://github.com/felipevbrito">
-  <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=felipevbrito&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/> -->
-  <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipevbrito&layout=compact&langs_count=7&theme=dark"/> -->
-</div>
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="Vinicius-python" height="35" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
-  <img align="center" alt="Vinicius-Django" height="35" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain-wordmark.svg">
-  <img align="center" alt="Vinicius-Docker" height="35" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg">
-  <img align="center" alt="Vinicius-HTML" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Vinicius-CSS" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
-  
-  ##
  
 <div> 
  <a href="https://discord.com" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
